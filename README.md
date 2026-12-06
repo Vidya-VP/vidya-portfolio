@@ -2,7 +2,7 @@
 
 A modern, interactive portfolio for **Vidya Patil**, Software Developer based in Bengaluru. Built with React, Tailwind CSS, Three.js, and Framer Motion.
 
-The site features a live 3D geometric core with a neural node network, cursor parallax, scroll-linked camera movement, glassmorphism cards, scroll-reveal animations, tilt project cards, and a validated contact form.
+The site features a live wireframe particle core with orbiting rings, cursor parallax, touch-drag interaction, scroll-linked camera movement, glassmorphism cards, scroll-reveal animations, tilt project cards, and a validated contact form.
 
 ---
 
@@ -31,7 +31,7 @@ The dev server runs at `http://localhost:5173`.
 If you are recreating this project from scratch, install the runtime dependencies with:
 
 ```bash
-npm install three @react-three/fiber @react-three/drei framer-motion lucide-react react react-dom
+npm install three @react-three/fiber framer-motion lucide-react react react-dom
 ```
 
 Then install the Vite + Tailwind toolchain:
@@ -48,7 +48,7 @@ npm install -D vite @vitejs/plugin-react tailwindcss @tailwindcss/vite
 | --- | --- |
 | Framework | React 19 + Vite |
 | Styling | Tailwind CSS v4 (`@tailwindcss/vite`) |
-| 3D | Three.js, `@react-three/fiber`, `@react-three/drei` |
+| 3D | Three.js + `@react-three/fiber` |
 | Animation | Framer Motion |
 | Icons | Lucide React + custom brand SVGs |
 | Fonts | Inter, Space Grotesk, JetBrains Mono (Google Fonts) |
@@ -94,14 +94,14 @@ npm install -D vite @vitejs/plugin-react tailwindcss @tailwindcss/vite
 ## Features
 
 ### 3D hero scene
-- Distorted icosahedron core with a glowing nucleus, violet wireframe shell, and orbital rings.
-- Procedural neural node network with distance-based connections and pulsing nodes.
-- Particle field and floating sparkles.
-- Cursor parallax across the whole page + scroll-linked camera dolly.
+- Nested cyan/violet wireframe icosahedron core with a faceted body, glowing corner nodes, and a pulsing nucleus.
+- Three tilted orbital rings with glowing satellites.
+- Additive cyan/violet particle dust — no image textures or shader-heavy materials.
+- Cursor parallax on desktop, touch-drag rotation on mobile (release eases back home) + scroll-linked camera dolly.
 - Pauses the render loop when the hero scrolls out of view.
 
 ### Performance & fallbacks
-- Lower geometry, node count, particle count, DPR, and disabled antialiasing on screens under 768px.
+- Lower geometry, node count, particle count, DPR, ring glow, and disabled antialiasing on screens under 768px.
 - WebGL capability detection with a CSS orb fallback.
 - Full fallback for `prefers-reduced-motion` visitors.
 - Graphite grid, gradient glows, and glass surfaces are pure CSS — no external image assets.
